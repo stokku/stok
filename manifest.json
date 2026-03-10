@@ -1,0 +1,58 @@
+{
+  "name": "STOKKU — Manajemen Stok",
+  "short_name": "STOKKU",
+  "description": "Aplikasi manajemen stok perkantoran offline",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#4f8ef7",
+  "orientation": "any",
+  "lang": "id",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Barang Masuk",
+      "short_name": "Masuk",
+      "url": "./index.html?page=stock-in"
+    },
+    {
+      "name": "Barang Keluar",
+      "short_name": "Keluar",
+      "url": "./index.html?page=stock-out"
+    },
+    {
+      "name": "Rekap Stok",
+      "short_name": "Rekap",
+      "url": "./index.html?page=stock-summary"
+    }
+  ]
+}
